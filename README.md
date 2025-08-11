@@ -3,7 +3,7 @@
 ---
 ## live Demo on Render
 
-Render: [PyblogAPI](pyblogapi.onrender.com)
+Render: [PyblogAPI](https://pyblogapi.onrender.com/blogs_list/)
 
 ---
 
