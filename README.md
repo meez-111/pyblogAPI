@@ -24,7 +24,6 @@ This project showcases proficiency in building a complete RESTful API, secure us
 
 All endpoints are designed to be intuitive and easy to use.
 
-### Customized API Endpoints
 
 | Endpoint                      | Method   | Description                                                                 |
 | :---------------------------- | :------- | :-------------------------------------------------------------------------- |
